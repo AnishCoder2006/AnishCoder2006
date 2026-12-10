@@ -1,137 +1,86 @@
-<!-- 🌟 PROFILE HEADER -->
-<h1 align="center">Hey there 👋, I'm Anish</h1>
-<h3 align="center">Full-Stack Developer · Exploring System Design 🏗️</h3>
+<h1 align="center">Anish S H</h1>
 
 <p align="center">
-  <a href="https://github.com/AnishCoder2006">
-    <img src="https://komarev.com/ghpvc/?username=AnishCoder2006&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-  </a>
+  Full-stack developer focused on backend and distributed systems · CS undergrad, Bengaluru
 </p>
-
----
-
-## 🧠 About Me
-
-I'm a **Computer Science undergraduate** who cares more about *why* a system is built a certain way than about shipping another CRUD app. I like digging into the reasoning behind design decisions — not just what a feature does, but the thinking that shaped it.
-
-- 🏗️ Currently deep-diving into **system design** — SOLID, design patterns, queues, caching, idempotency, and the trade-offs behind them
-- 🌐 Building with the **MERN stack**, moving toward production-grade patterns and deployment workflows (Kafka, Redis, Docker, CI/CD)
-- 🎯 **Goal:** To build products that are not just deployed, but also implement scalable techniques and efficient patterns — making them reliable, secure, and available to all users. Working toward a high-impact SDE role at a product company by shipping projects that hold up under real technical scrutiny, not just demo well.
-
----
-
-<h2 align="center">⚙️ Technology Arsenal ⚙️</h2>
 
 <p align="center">
-  <em>Building and deploying full-stack systems, backed by an understanding of how they scale.</em>
+  <a href="https://www.linkedin.com/in/anish-s-h"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://leetcode.com/u/AnishCoder2006/"><img src="https://img.shields.io/badge/LeetCode-Knight%20·%201905-FFA116?style=flat&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+  <img src="https://img.shields.io/badge/CodeChef-2★%20·%201523-5B4638?style=flat&logo=codechef&logoColor=white" alt="CodeChef"/>
 </p>
 
 ---
 
-<div align="center">
+I build systems and then measure them. I care about what happens under concurrency, failure and load more than about adding features, and I keep the numbers to back up what I claim.
 
-<h3>🌐 Frontend</h3>
-<p>
-  <img src="https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/-Redux%20Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white"/>
-  <img src="https://img.shields.io/badge/-Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
+- **Now:** building [CodeXync](https://github.com/AnishCoder2006/Code-Xync), a real-time collaborative code editor with sandboxed execution
+- **Open source:** 3 merged PRs to the [OpenTelemetry Go SDK](https://github.com/open-telemetry/opentelemetry-go/pulls?q=is%3Apr+is%3Amerged+author%3AAnishCoder2006), 4 merged in GSSoC 2026
+- **Interested in:** distributed systems, observability, reliability engineering
+
+## Projects
+
+### [CodeXync](https://github.com/AnishCoder2006/Code-Xync): real-time collaborative code editor
+
+<a href="https://github.com/AnishCoder2006/Code-Xync"><img src="https://raw.githubusercontent.com/AnishCoder2006/Code-Xync/main/docs/images/collaboration.png" alt="Two users editing the same file in CodeXync" width="720"/></a>
+
+Several people edit one file together, run it in a locked-down Docker sandbox, and accept AI fixes only after they have been tested.
+
+- Yjs CRDTs synced across 2 server nodes through Redis, with anti-entropy repair: **p50 7.5 ms / p95 62 ms** edit latency at 10 users
+- Found a race that let **192 of 200** concurrent runs past a cap of 50; fixed it with an atomic Redis Lua script and crash-safe leases (**exactly 50**)
+- Chaos drill (sync node, Redis and worker killed under live editing): **0 of 2,368 edits lost**, recovery in 38–103 ms
+- OpenTelemetry tracing through the job queue into the container, SLO burn-rate alerts, Trivy-scanned releases with SBOMs
+
+`Next.js` `TypeScript` `Node.js` `Yjs` `Redis` `BullMQ` `PostgreSQL` `Docker` `FastAPI` `LangGraph` `Qdrant` `OpenTelemetry`
+
+### [Gradely](https://github.com/AnishCoder2006/Gradely): student record management system
+
+Admin, teacher and student portals. Razorpay payments trigger an event-driven pipeline with idempotent consumers, so a payment is never processed twice, and the app keeps working with Redis or the message broker switched off.
+
+`React` `Redux Toolkit` `Express` `MongoDB` `Redis` `Socket.IO` `Razorpay` `Docker`
+
+### [HirePulse](https://github.com/AnishCoder2006/HirePulse): AI job-hunt platform
+
+Live job listings with background processing on BullMQ, résumé and cover-letter tailoring per posting, and a LangGraph mock-interview agent with voice input.
+
+`React` `Node.js` `MongoDB` `Redis` `BullMQ` `FastAPI` `LangGraph` `Gemini`
+
+<details>
+<summary><b>Hackathon projects</b></summary>
+<br/>
+
+- **[VoiceShield](https://github.com/AnishCoder2006/SIH26104-AI-Clone-Detector)** (Smart India Hackathon): detects spoofed and AI-cloned voices, with PyTorch and ONNX inference, English and Indic languages
+- **[DayFlow HRMS](https://github.com/AnishCoder2006/DayFlow-)** (Odoo hackathon, team of 4): full-stack HR management system
+
+</details>
+
+## Open source
+
+Merged into [open-telemetry/opentelemetry-go](https://github.com/open-telemetry/opentelemetry-go):
+
+- [#9716](https://github.com/open-telemetry/opentelemetry-go/pull/9716) `sdk/metric/metricdata`: document every metric aggregation kind
+- [#9748](https://github.com/open-telemetry/opentelemetry-go/pull/9748) `log`: document the `EnabledParameters` fields
+- [#9749](https://github.com/open-telemetry/opentelemetry-go/pull/9749) `sdk/trace`: document how each `SamplingResult` field affects a span
+
+**GirlScript Summer of Code 2026:** 4 merged PRs across 2 projects
+
+- [AegisAI](https://github.com/SdSarthak/AegisAI), an open-source AI governance and compliance platform:
+  [#987](https://github.com/SdSarthak/AegisAI/pull/987) refactored API docstrings and improved test coverage ·
+  [#861](https://github.com/SdSarthak/AegisAI/pull/861) fixed Windows venv commands in README and CONTRIBUTING ·
+  [#864](https://github.com/SdSarthak/AegisAI/pull/864) updated the copyright notice
+- [GitHub Tracker](https://github.com/GitMetricsLab/github_tracker), which monitors GitHub user activity:
+  [#557](https://github.com/GitMetricsLab/github_tracker/pull/557) improved the username input page with a loading state and better error handling
+
+## Tech
+
+**Languages:** TypeScript, JavaScript, Python, Go, C++, C<br/>
+**Backend:** Node.js, Express, FastAPI, BullMQ, WebSockets, Socket.IO<br/>
+**Frontend:** React, Next.js, Redux Toolkit, Tailwind CSS<br/>
+**Data:** PostgreSQL, MongoDB, Redis, Qdrant<br/>
+**Infra:** Docker, Linux, Nginx, GitHub Actions, OpenTelemetry, Grafana<br/>
+**AI:** LangGraph, RAG, MCP
+
+<p align="center">
+  <img height="165" src="https://streak-stats.demolab.com/?user=AnishCoder2006&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs?username=AnishCoder2006&langs_count=6&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
 </p>
-
-<h3>🖥️ Backend</h3>
-<p>
-  <img src="https://img.shields.io/badge/-Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/-Express-000000?style=for-the-badge&logo=express&logoColor=white"/>
-  <img src="https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-</p>
-
-<h3>🏗️ System Design & Infrastructure</h3>
-<p>
-  <img src="https://img.shields.io/badge/-Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white"/>
-  <img src="https://img.shields.io/badge/-Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
-  <img src="https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/-Socket.io-010101?style=for-the-badge&logo=socket.io&logoColor=white"/>
-</p>
-
-<h3>🗄️ Databases</h3>
-<p>
-  <img src="https://img.shields.io/badge/-MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/-PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-</p>
-
-<h3>💻 Languages</h3>
-<p>
-  <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/-C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
-</p>
-
-<h3>🧰 Tools & DevOps</h3>
-<p>
-  <img src="https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/-GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
-  <img src="https://img.shields.io/badge/-VS%20Code-0078D4?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-</p>
-
-</div>
-
----
-
-## 🚀 Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Student Record Management System</h3>
-      <p>Full-stack MERN platform with 3 role-based portals, event-driven payments (Kafka + idempotent consumers), Redis caching, Socket.IO real-time features, JWT + TOTP MFA, and CI/CD via GitHub Actions.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>VoiceShield</h3>
-      <p>Voice deepfake/spoof detection system (Smart India Hackathon project) with dual PyTorch/ONNX inference engines supporting English and Indic languages.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Federal Job AI Assistant</h3>
-      <p>Started as a Streamlit + CrewAI prototype, now being rebuilt as a full MERN application with expanded system-design components.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Dayflow HRMS</h3>
-      <p>Full-stack HRMS built with a 4-person team for an Odoo hackathon.</p>
-    </td>
-  </tr>
-</table>
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=AnishCoder2006&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs?username=AnishCoder2006&langs_count=4&theme=tokyonight" alt="Top Languages" />
-
-</div>
-
----
-
-## 🐍 Contribution Graph
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AnishCoder2006/AnishCoder2006/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AnishCoder2006/AnishCoder2006/output/github-snake.svg" />
-    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/AnishCoder2006/AnishCoder2006/output/github-snake.svg" />
-  </picture>
-</div>
-
----
-
-## 📈 What I'm Learning Now
-
-Right now I'm working backward from the fundamentals — OOP, then SOLID, then design patterns — and testing each one against real practice problems before calling it understood. The goal is to make the system-design work above something I can actually defend in a room, not just something I shipped once.
-
-<!-- Note: earlier ML/CV work (Keras, OpenCV, Scikit-Learn) reflects past exploration —
-     current focus has shifted to full-stack development and system design. -->
