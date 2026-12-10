@@ -1,7 +1,7 @@
 <h1 align="center">Anish S H</h1>
 
 <p align="center">
-  Full-stack developer focused on backend and distributed systems · CS undergrad, Bengaluru
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=640&lines=Backend+%26+distributed+systems;Real-time+sync+with+CRDTs;Measure%2C+break%2C+fix%2C+measure+again" alt="Backend and distributed systems"/>
 </p>
 
 <p align="center">
@@ -12,11 +12,15 @@
 
 ---
 
-I build systems and then measure them. I care about what happens under concurrency, failure and load more than about adding features, and I keep the numbers to back up what I claim.
-
-- **Now:** building [CodeXync](https://github.com/AnishCoder2006/Code-Xync), a real-time collaborative code editor with sandboxed execution
-- **Open source:** 3 merged PRs to the [OpenTelemetry Go SDK](https://github.com/open-telemetry/opentelemetry-go/pulls?q=is%3Apr+is%3Amerged+author%3AAnishCoder2006), 4 merged in GSSoC 2026
-- **Interested in:** distributed systems, observability, reliability engineering
+```ts
+const anish = {
+  role:        "Full-stack developer, CS undergrad @ DSCE Bengaluru",
+  building:    "CodeXync: real-time collaborative editor + sandboxed execution",
+  focus:       ["distributed systems", "observability", "reliability"],
+  openSource:  { "opentelemetry-go": 3, "gssoc-2026": 4 },   // merged PRs
+  approach:    "build it, break it on purpose, keep the numbers",
+};
+```
 
 ## Projects
 
