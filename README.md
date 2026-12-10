@@ -1,10 +1,11 @@
 <h1 align="center">Anish S H</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=640&lines=Backend+%26+distributed+systems;Real-time+sync+with+CRDTs;Measure%2C+break%2C+fix%2C+measure+again" alt="Backend and distributed systems"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=640&lines=Full-stack+%26+DevOps;Real-time+sync+with+CRDTs;Measure%2C+break%2C+fix%2C+measure+again" alt="Full-stack and DevOps"/>
 </p>
 
 <p align="center">
+  <a href="https://anish-sh.vercel.app"><img src="https://img.shields.io/badge/Portfolio-FF5A1F?style=flat&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/anish-s-h"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://leetcode.com/u/AnishCoder2006/"><img src="https://img.shields.io/badge/LeetCode-Knight%20·%201905-FFA116?style=flat&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
   <img src="https://img.shields.io/badge/CodeChef-2★%20·%201523-5B4638?style=flat&logo=codechef&logoColor=white" alt="CodeChef"/>
@@ -14,9 +15,9 @@
 
 ```ts
 const anish = {
-  role:        "Full-stack developer, CS undergrad @ DSCE Bengaluru",
+  role:        "3rd-year CS undergrad @ DSCE Bengaluru, full-stack & DevOps",
   building:    "CodeXync: real-time collaborative editor + sandboxed execution",
-  focus:       ["distributed systems", "observability", "reliability"],
+  focus:       ["devops", "observability", "reliability", "distributed systems"],
   openSource:  { "opentelemetry-go": 3, "gssoc-2026": 4 },   // merged PRs
   approach:    "build it, break it on purpose, keep the numbers",
 };
@@ -48,6 +49,11 @@ Admin, teacher and student portals. Razorpay payments trigger an event-driven pi
 Live job listings with background processing on BullMQ, résumé and cover-letter tailoring per posting, and a LangGraph mock-interview agent with voice input.
 
 `React` `Node.js` `MongoDB` `Redis` `BullMQ` `FastAPI` `LangGraph` `Gemini`
+
+### Internship assignments
+
+- **[Digital Heroes](https://github.com/AnishCoder2006/Digital-Heroes)** · [live demo](https://digital-heroes-chi-teal.vercel.app): subscription platform for golf score tracking, a monthly prize draw and charity giving. The draw engine and prize maths are pure functions with 16 tests; Supabase row-level security guards the data.<br/>`Next.js` `TypeScript` `Supabase` `PostgreSQL` `Razorpay`
+- **[Science Diagram Maker](https://github.com/AnishCoder2006/ScienceExperiment-)** · [live demo](https://science-experiment-nine.vercel.app): asks Gemini for animated science diagrams as SVG, checks each one in code against six rules, retries once with the exact failures, and lets a reviewer approve or reject. 42 offline tests.<br/>`Next.js` `TypeScript` `Gemini API`
 
 <details>
 <summary><b>Hackathon projects</b></summary>
@@ -81,7 +87,7 @@ Merged into [open-telemetry/opentelemetry-go](https://github.com/open-telemetry/
 **Backend:** Node.js, Express, FastAPI, BullMQ, WebSockets, Socket.IO<br/>
 **Frontend:** React, Next.js, Redux Toolkit, Tailwind CSS<br/>
 **Data:** PostgreSQL, MongoDB, Redis, Qdrant<br/>
-**Infra:** Docker, Linux, Nginx, GitHub Actions, OpenTelemetry, Grafana<br/>
+**DevOps:** Docker, Linux, Nginx, GitHub Actions, OpenTelemetry, Grafana, Trivy<br/>
 **AI:** LangGraph, RAG, MCP
 
 <p align="center">
