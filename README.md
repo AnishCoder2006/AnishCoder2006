@@ -1,7 +1,7 @@
 <h1 align="center">Anish S H</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=640&lines=Full-stack+%26+DevOps;Real-time+sync+with+CRDTs;Measure%2C+break%2C+fix%2C+measure+again" alt="Full-stack and DevOps"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=640&lines=Full-stack+developer%2C+into+DevOps;Real-time+sync+with+CRDTs;Measure%2C+break%2C+fix%2C+measure+again" alt="Full-stack developer, into DevOps"/>
 </p>
 
 <p align="center">
@@ -15,10 +15,10 @@
 
 ```ts
 const anish = {
-  role:        "3rd-year CS undergrad @ DSCE Bengaluru, full-stack & DevOps",
+  role:        "3rd-year CS undergrad @ DSCE Bengaluru, full-stack developer, into DevOps",
   building:    "CodeXync: real-time collaborative editor + sandboxed execution",
   focus:       ["devops", "observability", "reliability", "distributed systems"],
-  openSource:  { "opentelemetry-go": 3, "gssoc-2026": 4 },   // merged PRs
+  openSource:  { "opentelemetry-go": 4, "gssoc-2026": 4 },   // merged PRs
   approach:    "build it, break it on purpose, keep the numbers",
 };
 ```
@@ -38,11 +38,13 @@ Several people edit one file together, run it in a locked-down Docker sandbox, a
 
 `Next.js` `TypeScript` `Node.js` `Yjs` `Redis` `BullMQ` `PostgreSQL` `Docker` `FastAPI` `LangGraph` `Qdrant` `OpenTelemetry`
 
-### [Gradely](https://github.com/AnishCoder2006/Gradely): student record management system
+### [Gradely](https://github.com/AnishCoder2006/Gradely): student record management system · [live demo](https://gradely-virid.vercel.app)
 
-Admin, teacher and student portals. Razorpay payments trigger an event-driven pipeline with idempotent consumers, so a payment is never processed twice, and the app keeps working with Redis or the message broker switched off.
+<a href="https://github.com/AnishCoder2006/Gradely"><img src="https://raw.githubusercontent.com/AnishCoder2006/Gradely/main/docs/images/student-grades.webp" alt="A student's grade sheet in Gradely with GPA and credits" width="720"/></a>
 
-`React` `Redux Toolkit` `Express` `MongoDB` `Redis` `Socket.IO` `Razorpay` `Docker`
+Admin, teacher and student portals for grades, attendance and fees. Razorpay payments are signature-checked and processed exactly once, real-time updates reach every server instance through Redis, and the app keeps working with Redis or the message broker switched off. 32 tests run in CI on every push.
+
+`React` `TypeScript` `Redux Toolkit` `Express` `MongoDB` `Redis` `Socket.IO` `Razorpay` `Docker`
 
 ### [HirePulse](https://github.com/AnishCoder2006/HirePulse): AI job-hunt platform
 
@@ -68,6 +70,7 @@ Live job listings with background processing on BullMQ, résumé and cover-lette
 
 Merged into [open-telemetry/opentelemetry-go](https://github.com/open-telemetry/opentelemetry-go):
 
+- [#9718](https://github.com/open-telemetry/opentelemetry-go/pull/9718) `otlpmetricgrpc`, `otlpmetrichttp`: make `Shutdown` honor its deadline during an in-flight export, with tests that reproduce the hang
 - [#9716](https://github.com/open-telemetry/opentelemetry-go/pull/9716) `sdk/metric/metricdata`: document every metric aggregation kind
 - [#9748](https://github.com/open-telemetry/opentelemetry-go/pull/9748) `log`: document the `EnabledParameters` fields
 - [#9749](https://github.com/open-telemetry/opentelemetry-go/pull/9749) `sdk/trace`: document how each `SamplingResult` field affects a span
