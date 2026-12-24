@@ -1,29 +1,41 @@
 <h1 align="center">Anish S H</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=640&lines=Full-stack+developer%2C+into+DevOps;Real-time+sync+with+CRDTs;Measure%2C+break%2C+fix%2C+measure+again" alt="Full-stack developer, into DevOps"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=700&lines=Backend+%26+DevOps%2C+Go+and+Kubernetes;Security+for+AI+agents+on+Kubernetes;Measure%2C+break%2C+fix%2C+measure+again" alt="Backend and DevOps, Go and Kubernetes"/>
 </p>
 
 <p align="center">
   <a href="https://anish-sh.vercel.app"><img src="https://img.shields.io/badge/Portfolio-FF5A1F?style=flat&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/anish-s-h"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://leetcode.com/u/AnishCoder2006/"><img src="https://img.shields.io/badge/LeetCode-Knight%20·%201905-FFA116?style=flat&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
-  <img src="https://img.shields.io/badge/CodeChef-2★%20·%201523-5B4638?style=flat&logo=codechef&logoColor=white" alt="CodeChef"/>
 </p>
 
 ---
 
 ```ts
 const anish = {
-  role:        "3rd-year CS undergrad @ DSCE Bengaluru, full-stack developer, into DevOps",
-  building:    "CodeXync: real-time collaborative editor + sandboxed execution",
-  focus:       ["devops", "observability", "reliability", "distributed systems"],
-  openSource:  { "opentelemetry-go": 4, "gssoc-2026": 4 },   // merged PRs
+  role:        "3rd-year CS undergrad @ DSCE Bengaluru (CSE '28), backend and DevOps",
+  building:    "KubeGuard: a security gateway for AI agents on Kubernetes (Go)",
+  focus:       ["backend systems", "kubernetes", "observability", "reliability"],
+  openSource:  { total: 20, projects: 8 },   // merged PRs
+  cncf:        ["opentelemetry-go", "kubescape", "opencost", "jaeger"],
   approach:    "build it, break it on purpose, keep the numbers",
 };
 ```
 
 ## Projects
+
+### KubeGuard: security gateway for AI agents on Kubernetes · v0.3.0
+
+A gateway that sits between an AI agent and Kubernetes. Every tool call is checked against a CEL policy (default deny), dry-run as the agent's service account, held for a human when it is risky, and written to a hash-chained audit log before it is forwarded.
+
+- One-time human approval, valid for 10 minutes and bound to the exact request
+- Tool pinning: if an upstream tool definition changes, it is quarantined
+- Output redaction, and session taint after the agent reads logs or events
+- A second wall outside the gateway (namespaced RBAC with no Secret access, Pod Security restricted, admission policy against privileged pods) that still holds with the gateway off
+- Scripted test run on a laptop k3d cluster: **33 of 33 attacks refused or held, 21 of 21 normal tasks worked, +21 ms p50 per read call**
+
+`Go` `MCP` `CEL` `Kubernetes` `Helm` `Prometheus` `Grafana` `OpenTelemetry` `Next.js` `GitHub Actions`
 
 ### [CodeXync](https://github.com/AnishCoder2006/Code-Xync): real-time collaborative code editor
 
@@ -46,21 +58,13 @@ Admin, teacher and student portals for grades, attendance and fees. Razorpay pay
 
 `React` `TypeScript` `Redux Toolkit` `Express` `MongoDB` `Redis` `Socket.IO` `Razorpay` `Docker`
 
-### [HirePulse](https://github.com/AnishCoder2006/HirePulse): AI job-hunt platform
-
-Live job listings with background processing on BullMQ, résumé and cover-letter tailoring per posting, and a LangGraph mock-interview agent with voice input.
-
-`React` `Node.js` `MongoDB` `Redis` `BullMQ` `FastAPI` `LangGraph` `Gemini`
-
-### Internship assignments
-
-- **[Digital Heroes](https://github.com/AnishCoder2006/Digital-Heroes)** · [live demo](https://digital-heroes-chi-teal.vercel.app): subscription platform for golf score tracking, a monthly prize draw and charity giving. The draw engine and prize maths are pure functions with 16 tests; Supabase row-level security guards the data.<br/>`Next.js` `TypeScript` `Supabase` `PostgreSQL` `Razorpay`
-- **[Science Diagram Maker](https://github.com/AnishCoder2006/ScienceExperiment-)** · [live demo](https://science-experiment-nine.vercel.app): asks Gemini for animated science diagrams as SVG, checks each one in code against six rules, retries once with the exact failures, and lets a reviewer approve or reject. 42 offline tests.<br/>`Next.js` `TypeScript` `Gemini API`
-
 <details>
-<summary><b>Hackathon projects</b></summary>
+<summary><b>More projects</b></summary>
 <br/>
 
+- **[HirePulse](https://github.com/AnishCoder2006/HirePulse)**: AI job-hunt platform with background processing on BullMQ, résumé tailoring per posting, and a LangGraph mock-interview agent with voice input.<br/>`React` `Node.js` `MongoDB` `Redis` `BullMQ` `FastAPI` `LangGraph` `Gemini`
+- **[Digital Heroes](https://github.com/AnishCoder2006/Digital-Heroes)** · [live demo](https://digital-heroes-chi-teal.vercel.app): subscription platform for golf score tracking, a monthly prize draw and charity giving. The draw engine and prize maths are pure functions with 16 tests; Supabase row-level security guards the data.<br/>`Next.js` `TypeScript` `Supabase` `PostgreSQL` `Razorpay`
+- **[Science Diagram Maker](https://github.com/AnishCoder2006/ScienceExperiment-)** · [live demo](https://science-experiment-nine.vercel.app): asks Gemini for animated science diagrams as SVG, checks each one in code against six rules, retries once with the exact failures, and lets a reviewer approve or reject. 42 offline tests.<br/>`Next.js` `TypeScript` `Gemini API`
 - **[VoiceShield](https://github.com/AnishCoder2006/SIH26104-AI-Clone-Detector)** (Smart India Hackathon): detects spoofed and AI-cloned voices, with PyTorch and ONNX inference, English and Indic languages
 - **[DayFlow HRMS](https://github.com/AnishCoder2006/DayFlow-)** (Odoo hackathon, team of 4): full-stack HR management system
 
@@ -68,30 +72,34 @@ Live job listings with background processing on BullMQ, résumé and cover-lette
 
 ## Open source
 
-Merged into [open-telemetry/opentelemetry-go](https://github.com/open-telemetry/opentelemetry-go):
+**20 merged PRs across 8 projects.** Click a project to see its merged PRs.
+
+| Project | Merged PRs | Link |
+|---|---|---|
+| OpenTelemetry Go (CNCF) | 4 | [PRs](https://github.com/open-telemetry/opentelemetry-go/pulls?q=is%3Apr+author%3AAnishCoder2006+is%3Amerged) |
+| Kubescape (CNCF) | 4 | [PRs](https://github.com/pulls?q=is%3Apr+author%3AAnishCoder2006+is%3Amerged+org%3Akubescape) |
+| OpenCost (CNCF) | 3 | [PRs](https://github.com/pulls?q=is%3Apr+author%3AAnishCoder2006+is%3Amerged+org%3Aopencost) |
+| Jaeger (CNCF) | 3 | [PRs](https://github.com/pulls?q=is%3Apr+author%3AAnishCoder2006+is%3Amerged+org%3Ajaegertracing) |
+| AegisAI (GSSoC 2026) | 3 | [PRs](https://github.com/SdSarthak/AegisAI/pulls?q=is%3Apr+author%3AAnishCoder2006+is%3Amerged) |
+| Keploy | 1 | [PRs](https://github.com/pulls?q=is%3Apr+author%3AAnishCoder2006+is%3Amerged+org%3Akeploy) |
+| Unikraft | 1 | [PRs](https://github.com/pulls?q=is%3Apr+author%3AAnishCoder2006+is%3Amerged+org%3Aunikraft) |
+| GitHub Tracker (GSSoC 2026) | 1 | [PRs](https://github.com/GitMetricsLab/github_tracker/pulls?q=is%3Apr+author%3AAnishCoder2006+is%3Amerged) |
+
+Selected work in [open-telemetry/opentelemetry-go](https://github.com/open-telemetry/opentelemetry-go):
 
 - [#9718](https://github.com/open-telemetry/opentelemetry-go/pull/9718) `otlpmetricgrpc`, `otlpmetrichttp`: make `Shutdown` honor its deadline during an in-flight export, with tests that reproduce the hang
 - [#9716](https://github.com/open-telemetry/opentelemetry-go/pull/9716) `sdk/metric/metricdata`: document every metric aggregation kind
 - [#9748](https://github.com/open-telemetry/opentelemetry-go/pull/9748) `log`: document the `EnabledParameters` fields
 - [#9749](https://github.com/open-telemetry/opentelemetry-go/pull/9749) `sdk/trace`: document how each `SamplingResult` field affects a span
 
-**GirlScript Summer of Code 2026:** 4 merged PRs across 2 projects
-
-- [AegisAI](https://github.com/SdSarthak/AegisAI), an open-source AI governance and compliance platform:
-  [#987](https://github.com/SdSarthak/AegisAI/pull/987) refactored API docstrings and improved test coverage ·
-  [#861](https://github.com/SdSarthak/AegisAI/pull/861) fixed Windows venv commands in README and CONTRIBUTING ·
-  [#864](https://github.com/SdSarthak/AegisAI/pull/864) updated the copyright notice
-- [GitHub Tracker](https://github.com/GitMetricsLab/github_tracker), which monitors GitHub user activity:
-  [#557](https://github.com/GitMetricsLab/github_tracker/pull/557) improved the username input page with a loading state and better error handling
-
 ## Tech
 
-**Languages:** TypeScript, JavaScript, Python, Go, C++, C<br/>
+**Languages:** Go, TypeScript, JavaScript, Python, C++, C<br/>
 **Backend:** Node.js, Express, FastAPI, BullMQ, WebSockets, Socket.IO<br/>
-**Frontend:** React, Next.js, Redux Toolkit, Tailwind CSS<br/>
+**DevOps and cloud-native:** Docker, Kubernetes, Helm, Linux, Nginx, GitHub Actions, OpenTelemetry, Prometheus, Grafana, Trivy<br/>
 **Data:** PostgreSQL, MongoDB, Redis, Qdrant<br/>
-**DevOps:** Docker, Linux, Nginx, GitHub Actions, OpenTelemetry, Grafana, Trivy<br/>
-**AI:** LangGraph, RAG, MCP
+**Frontend:** React, Next.js, Redux Toolkit, Tailwind CSS<br/>
+**AI:** MCP, LangGraph, RAG
 
 <p align="center">
   <img height="165" src="https://streak-stats.demolab.com/?user=AnishCoder2006&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
