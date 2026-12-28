@@ -1,107 +1,119 @@
 <h1 align="center">Anish S H</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=700&lines=Backend+%26+DevOps%2C+Go+and+Kubernetes;Security+for+AI+agents+on+Kubernetes;Measure%2C+break%2C+fix%2C+measure+again" alt="Backend and DevOps, Go and Kubernetes"/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/typing-dark.svg"><img src="assets/typing-light.svg" alt="Backend and DevOps, Go and Kubernetes. Security for AI agents on Kubernetes. Measure, break, fix, measure again."></picture>
 </p>
 
 <p align="center">
-  <a href="https://anish-sh.vercel.app"><img src="https://img.shields.io/badge/Portfolio-FF5A1F?style=flat&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/anish-s-h"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://leetcode.com/u/AnishCoder2006/"><img src="https://img.shields.io/badge/LeetCode-Knight%20·%201905-FFA116?style=flat&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+<a href="https://anish-sh.vercel.app"><img src="assets/link-portfolio.svg" height="34" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/anish-s-h"><img src="assets/link-linkedin.svg" height="34" alt="LinkedIn"></a>
+<a href="https://leetcode.com/u/AnishCoder2006/"><img src="assets/link-leetcode.svg" height="34" alt="LeetCode Knight, 1905"></a>
 </p>
 
----
-
-```ts
-const anish = {
-  role:        "3rd-year CS undergrad @ DSCE Bengaluru (CSE '28), backend and DevOps",
-  building:    "KubeGuard: a security gateway for AI agents on Kubernetes (Go)",
-  focus:       ["backend systems", "kubernetes", "observability", "reliability"],
-  openSource:  { total: 20, projects: 8 },   // merged PRs
-  cncf:        ["opentelemetry-go", "kubescape", "opencost", "jaeger"],
-  approach:    "build it, break it on purpose, keep the numbers",
-};
-```
-
-## Projects
-
-### KubeGuard: security gateway for AI agents on Kubernetes · v0.3.0
-
-A gateway that sits between an AI agent and Kubernetes. Every tool call is checked against a CEL policy (default deny), dry-run as the agent's service account, held for a human when it is risky, and written to a hash-chained audit log before it is forwarded.
-
-- One-time human approval, valid for 10 minutes and bound to the exact request
-- Tool pinning: if an upstream tool definition changes, it is quarantined
-- Output redaction, and session taint after the agent reads logs or events
-- A second wall outside the gateway (namespaced RBAC with no Secret access, Pod Security restricted, admission policy against privileged pods) that still holds with the gateway off
-- Scripted test run on a laptop k3d cluster: **33 of 33 attacks refused or held, 21 of 21 normal tasks worked, +21 ms p50 per read call**
-
-`Go` `MCP` `CEL` `Kubernetes` `Helm` `Prometheus` `Grafana` `OpenTelemetry` `Next.js` `GitHub Actions`
-
-### [CodeXync](https://github.com/AnishCoder2006/Code-Xync): real-time collaborative code editor
-
-<a href="https://github.com/AnishCoder2006/Code-Xync"><img src="https://raw.githubusercontent.com/AnishCoder2006/Code-Xync/main/docs/images/collaboration.png" alt="Two users editing the same file in CodeXync" width="720"/></a>
-
-Several people edit one file together, run it in a locked-down Docker sandbox, and accept AI fixes only after they have been tested.
-
-- Yjs CRDTs synced across 2 server nodes through Redis, with anti-entropy repair: **p50 7.5 ms / p95 62 ms** edit latency at 10 users
-- Found a race that let **192 of 200** concurrent runs past a cap of 50; fixed it with an atomic Redis Lua script and crash-safe leases (**exactly 50**)
-- Chaos drill (sync node, Redis and worker killed under live editing): **0 of 2,368 edits lost**, recovery in 38–103 ms
-- OpenTelemetry tracing through the job queue into the container, SLO burn-rate alerts, Trivy-scanned releases with SBOMs
-
-`Next.js` `TypeScript` `Node.js` `Yjs` `Redis` `BullMQ` `PostgreSQL` `Docker` `FastAPI` `LangGraph` `Qdrant` `OpenTelemetry`
-
-### [Gradely](https://github.com/AnishCoder2006/Gradely): student record management system · [live demo](https://gradely-virid.vercel.app)
-
-<a href="https://github.com/AnishCoder2006/Gradely"><img src="https://raw.githubusercontent.com/AnishCoder2006/Gradely/main/docs/images/student-grades.webp" alt="A student's grade sheet in Gradely with GPA and credits" width="720"/></a>
-
-Admin, teacher and student portals for grades, attendance and fees. Razorpay payments are signature-checked and processed exactly once, real-time updates reach every server instance through Redis, and the app keeps working with Redis or the message broker switched off. 32 tests run in CI on every push.
-
-`React` `TypeScript` `Redux Toolkit` `Express` `MongoDB` `Redis` `Socket.IO` `Razorpay` `Docker`
-
-<details>
-<summary><b>More projects</b></summary>
-<br/>
-
-- **[HirePulse](https://github.com/AnishCoder2006/HirePulse)**: AI job-hunt platform with background processing on BullMQ, résumé tailoring per posting, and a LangGraph mock-interview agent with voice input.<br/>`React` `Node.js` `MongoDB` `Redis` `BullMQ` `FastAPI` `LangGraph` `Gemini`
-- **[Digital Heroes](https://github.com/AnishCoder2006/Digital-Heroes)** · [live demo](https://digital-heroes-chi-teal.vercel.app): subscription platform for golf score tracking, a monthly prize draw and charity giving. The draw engine and prize maths are pure functions with 16 tests; Supabase row-level security guards the data.<br/>`Next.js` `TypeScript` `Supabase` `PostgreSQL` `Razorpay`
-- **[Science Diagram Maker](https://github.com/AnishCoder2006/ScienceExperiment-)** · [live demo](https://science-experiment-nine.vercel.app): asks Gemini for animated science diagrams as SVG, checks each one in code against six rules, retries once with the exact failures, and lets a reviewer approve or reject. 42 offline tests.<br/>`Next.js` `TypeScript` `Gemini API`
-- **[VoiceShield](https://github.com/AnishCoder2006/SIH26104-AI-Clone-Detector)** (Smart India Hackathon): detects spoofed and AI-cloned voices, with PyTorch and ONNX inference, English and Indic languages
-- **[DayFlow HRMS](https://github.com/AnishCoder2006/DayFlow-)** (Odoo hackathon, team of 4): full-stack HR management system
-
-</details>
+I'm a third-year computer science student at DSCE, Bengaluru (class of 2028). I work on backend systems and Kubernetes, and I contribute to CNCF projects, mostly on security policy and observability. I like to build something, break it on purpose, and keep the numbers.
 
 ## Open source
 
-**20 merged PRs across 8 projects.** Click a project to see its merged PRs.
-
-| Project | Merged PRs | Link |
-|---|---|---|
-| OpenTelemetry Go (CNCF) | 4 | [PRs](https://github.com/open-telemetry/opentelemetry-go/pulls?q=is%3Apr+author%3AAnishCoder2006+is%3Amerged) |
-| Kubescape (CNCF) | 4 | [PRs](https://github.com/pulls?q=is%3Apr+author%3AAnishCoder2006+is%3Amerged+org%3Akubescape) |
-| OpenCost (CNCF) | 3 | [PRs](https://github.com/pulls?q=is%3Apr+author%3AAnishCoder2006+is%3Amerged+org%3Aopencost) |
-| Jaeger (CNCF) | 3 | [PRs](https://github.com/pulls?q=is%3Apr+author%3AAnishCoder2006+is%3Amerged+org%3Ajaegertracing) |
-| AegisAI (GSSoC 2026) | 3 | [PRs](https://github.com/SdSarthak/AegisAI/pulls?q=is%3Apr+author%3AAnishCoder2006+is%3Amerged) |
-| Keploy | 1 | [PRs](https://github.com/pulls?q=is%3Apr+author%3AAnishCoder2006+is%3Amerged+org%3Akeploy) |
-| Unikraft | 1 | [PRs](https://github.com/pulls?q=is%3Apr+author%3AAnishCoder2006+is%3Amerged+org%3Aunikraft) |
-| GitHub Tracker (GSSoC 2026) | 1 | [PRs](https://github.com/GitMetricsLab/github_tracker/pulls?q=is%3Apr+author%3AAnishCoder2006+is%3Amerged) |
-
-Selected work in [open-telemetry/opentelemetry-go](https://github.com/open-telemetry/opentelemetry-go):
-
-- [#9718](https://github.com/open-telemetry/opentelemetry-go/pull/9718) `otlpmetricgrpc`, `otlpmetrichttp`: make `Shutdown` honor its deadline during an in-flight export, with tests that reproduce the hang
-- [#9716](https://github.com/open-telemetry/opentelemetry-go/pull/9716) `sdk/metric/metricdata`: document every metric aggregation kind
-- [#9748](https://github.com/open-telemetry/opentelemetry-go/pull/9748) `log`: document the `EnabledParameters` fields
-- [#9749](https://github.com/open-telemetry/opentelemetry-go/pull/9749) `sdk/trace`: document how each `SamplingResult` field affects a span
-
-## Tech
-
-**Languages:** Go, TypeScript, JavaScript, Python, C++, C<br/>
-**Backend:** Node.js, Express, FastAPI, BullMQ, WebSockets, Socket.IO<br/>
-**DevOps and cloud-native:** Docker, Kubernetes, Helm, Linux, Nginx, GitHub Actions, OpenTelemetry, Prometheus, Grafana, Trivy<br/>
-**Data:** PostgreSQL, MongoDB, Redis, Qdrant<br/>
-**Frontend:** React, Next.js, Redux Toolkit, Tailwind CSS<br/>
-**AI:** MCP, LangGraph, RAG
+**28 merged pull requests in 9 projects, 20 of them in CNCF projects.** Click a card to see the pull requests.
 
 <p align="center">
-  <img height="165" src="https://streak-stats.demolab.com/?user=AnishCoder2006&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs?username=AnishCoder2006&langs_count=6&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+<a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AAnishCoder2006+org%3Akubescape"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss/kubescape-dark.svg"><img src="assets/oss/kubescape-light.svg" width="410" alt="Kubescape: 10 merged pull requests. New prioritize command, CEL admission policies and fixes to the auto-fixer"></picture></a>
+<a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AAnishCoder2006+org%3Aopen-telemetry"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss/opentelemetry-dark.svg"><img src="assets/oss/opentelemetry-light.svg" width="410" alt="OpenTelemetry Go: 4 merged pull requests. Exporters now honor the Shutdown deadline during an in-flight export"></picture></a>
+<a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AAnishCoder2006+org%3Aopencost"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss/opencost-dark.svg"><img src="assets/oss/opencost-light.svg" width="410" alt="OpenCost: 3 merged pull requests. Fixed a panic on shutdown and unit prices wrongly added together"></picture></a>
+<a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AAnishCoder2006+org%3Ajaegertracing"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss/jaeger-dark.svg"><img src="assets/oss/jaeger-light.svg" width="410" alt="Jaeger: 3 merged pull requests. Requests in flight finish on shutdown, safer index clean-up and rollover"></picture></a>
 </p>
+
+<p align="center">
+<a href="https://github.com/SdSarthak/AegisAI/pulls?q=is%3Apr+is%3Amerged+author%3AAnishCoder2006"><img src="assets/oss/aegisai.svg" height="32" alt="AegisAI: 3 merged"></a>
+<a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AAnishCoder2006+org%3Aunikraft"><img src="assets/oss/unikraft.svg" height="32" alt="Unikraft: 2 merged"></a>
+<a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AAnishCoder2006+org%3Akeploy"><img src="assets/oss/keploy.svg" height="32" alt="Keploy: 1 merged"></a>
+<a href="https://github.com/edulinq/autograder-server/pulls?q=is%3Apr+is%3Amerged+author%3AAnishCoder2006"><img src="assets/oss/autograder-server.svg" height="32" alt="Autograder Server: 1 merged"></a>
+<a href="https://github.com/GitMetricsLab/github_tracker/pulls?q=is%3Apr+is%3Amerged+author%3AAnishCoder2006"><img src="assets/oss/github-tracker.svg" height="32" alt="GitHub Tracker: 1 merged"></a>
+</p>
+
+Some of that work:
+
+- **Kubescape** [#7153](https://github.com/kubescape/kubescape/pull/7153): added the `kubescape prioritize` command
+- **Kubescape** [#259](https://github.com/kubescape/cel-admission-library/pull/259): CEL admission policies for the API server's profiling, audit and lookup settings
+- **OpenTelemetry Go** [#9718](https://github.com/open-telemetry/opentelemetry-go/pull/9718): `Shutdown` now honors its deadline while an export is in flight
+- **Jaeger** [#10466](https://github.com/jaegertracing/jaeger/pull/10466): remote storage lets requests in flight finish before it shuts down
+- **OpenCost** [#4458](https://github.com/opencost/opencost/pull/4458): no more panic on shutdown when Kubernetes is disabled
+
+## Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/AnishCoder2006/KubeGaurd"><img src="assets/kubeguard.webp" alt="KubeGuard holding a scale-to-zero request until a person approves it"></a>
+
+### [KubeGuard](https://github.com/AnishCoder2006/KubeGaurd)
+
+A security gateway between AI agents and Kubernetes. It checks every tool call against policy, dry-runs it, and holds risky changes until a person approves.
+
+**33 of 33 attacks and risky actions refused or held**, while 21 of 21 normal tasks still worked. Adds 21 ms per read call (p50). [Results](https://github.com/AnishCoder2006/KubeGaurd#results)
+
+`Go` `MCP` `CEL` `Kubernetes` `Helm` `OpenTelemetry`
+
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/AnishCoder2006/Code-Xync"><img src="assets/codexync.webp" alt="Two people editing the same C++ file in CodeXync"></a>
+
+### [CodeXync](https://github.com/AnishCoder2006/Code-Xync)
+
+A code editor several people can use at once. Code runs in a locked-down Docker sandbox, and AI fixes are tested before anyone can accept them.
+
+**0 of 2,368 edits lost** while a sync server, Redis and a worker were killed during live editing. [Chaos report](https://github.com/AnishCoder2006/Code-Xync/blob/main/benchmarks/results/chaos-report.md)
+
+`TypeScript` `Next.js` `Yjs` `Redis` `PostgreSQL` `Docker`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/AnishCoder2006/Gradely"><img src="assets/gradely.webp" alt="A student grade sheet in Gradely with GPA and credits"></a>
+
+### [Gradely](https://github.com/AnishCoder2006/Gradely) · [live](https://gradely-virid.vercel.app)
+
+Student records for admins, teachers and students: grades, attendance and fees, with live updates and signature-checked Razorpay payments.
+
+**A payment event delivered twice is processed once**, one of 32 backend tests that run on every push. [How it's checked](https://github.com/AnishCoder2006/Gradely#engineering-highlights)
+
+`TypeScript` `React` `Express` `MongoDB` `Redis` `Socket.IO`
+
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/AnishCoder2006/Digital-Heroes"><img src="assets/digital-heroes.webp" alt="Digital Heroes dashboard showing golf scores"></a>
+
+### [Digital Heroes](https://github.com/AnishCoder2006/Digital-Heroes) · [live](https://digital-heroes-chi-teal.vercel.app)
+
+A subscription platform for golf score tracking, a monthly prize draw and charity giving. Row-level security in the database guards each user's data.
+
+**16 tests cover the draw, prize and score rules**, which are written as pure functions. [Tests](https://github.com/AnishCoder2006/Digital-Heroes/tree/main/digital-heroes/src/tests)
+
+`TypeScript` `Next.js` `Supabase` `PostgreSQL`
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>More projects</b></summary>
+<br>
+
+- **[HirePulse](https://github.com/AnishCoder2006/HirePulse)**: job-hunt platform that tailors a résumé to each posting and runs mock interviews by voice. `React` `Node.js` `BullMQ` `FastAPI` `LangGraph`
+- **[Science Diagram Maker](https://github.com/AnishCoder2006/ScienceExperiment-)** ([live](https://science-experiment-nine.vercel.app)): generates animated science diagrams and checks each one in code before a person reviews it. `Next.js` `TypeScript` `Gemini API`
+- **[DayFlow HRMS](https://github.com/AnishCoder2006/DayFlow-)**: HR management system built by a team of four at the Odoo hackathon.
+
+</details>
+
+## Tech stack
+
+<table>
+<tr><td><b>Languages</b></td><td><img src="assets/stack/go.svg" height="32" alt="Go"> <img src="assets/stack/typescript.svg" height="32" alt="TypeScript"> <img src="assets/stack/javascript.svg" height="32" alt="JavaScript"> <img src="assets/stack/python.svg" height="32" alt="Python"> <img src="assets/stack/cpp.svg" height="32" alt="C++"> <img src="assets/stack/c.svg" height="32" alt="C"></td></tr>
+<tr><td><b>Cloud native</b></td><td><img src="assets/stack/kubernetes.svg" height="32" alt="Kubernetes"> <img src="assets/stack/docker.svg" height="32" alt="Docker"> <img src="assets/stack/helm.svg" height="32" alt="Helm"> <img src="assets/stack/nginx.svg" height="32" alt="Nginx"> <img src="assets/stack/linux.svg" height="32" alt="Linux"> <img src="assets/stack/github-actions.svg" height="32" alt="GitHub Actions"></td></tr>
+<tr><td><b>Observability and security</b></td><td><img src="assets/stack/opentelemetry.svg" height="32" alt="OpenTelemetry"> <img src="assets/stack/prometheus.svg" height="32" alt="Prometheus"> <img src="assets/stack/grafana.svg" height="32" alt="Grafana"> <img src="assets/stack/trivy.svg" height="32" alt="Trivy"></td></tr>
+<tr><td><b>Backend</b></td><td><img src="assets/stack/node-js.svg" height="32" alt="Node.js"> <img src="assets/stack/express.svg" height="32" alt="Express"> <img src="assets/stack/fastapi.svg" height="32" alt="FastAPI"> <img src="assets/stack/socket-io.svg" height="32" alt="Socket.IO"> <img src="assets/stack/bullmq.svg" height="32" alt="BullMQ"></td></tr>
+<tr><td><b>Data</b></td><td><img src="assets/stack/postgresql.svg" height="32" alt="PostgreSQL"> <img src="assets/stack/mongodb.svg" height="32" alt="MongoDB"> <img src="assets/stack/redis.svg" height="32" alt="Redis"> <img src="assets/stack/qdrant.svg" height="32" alt="Qdrant"></td></tr>
+<tr><td><b>Frontend</b></td><td><img src="assets/stack/react.svg" height="32" alt="React"> <img src="assets/stack/next-js.svg" height="32" alt="Next.js"> <img src="assets/stack/redux-toolkit.svg" height="32" alt="Redux Toolkit"> <img src="assets/stack/tailwind-css.svg" height="32" alt="Tailwind CSS"></td></tr>
+<tr><td><b>AI</b></td><td><img src="assets/stack/mcp.svg" height="32" alt="MCP"> <img src="assets/stack/langgraph.svg" height="32" alt="LangGraph"></td></tr>
+</table>
