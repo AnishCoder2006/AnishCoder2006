@@ -14,7 +14,7 @@ I'm a third-year computer science student at DSCE, Bengaluru (class of 2028). I 
 
 ## Open source
 
-**38 merged pull requests in 9 projects, 29 of them in CNCF projects.** Click a card to see the pull requests.
+**40 merged pull requests in 9 projects, 29 of them in CNCF projects.** Click a card to see the pull requests.
 
 <p align="center">
 <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AAnishCoder2006+org%3Akubescape"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss/kubescape-dark.svg"><img src="assets/oss/kubescape-light.svg" width="410" alt="Kubescape: 19 merged pull requests. New prioritize command, CEL admission policies and fixes to the auto-fixer"></picture></a>
@@ -27,7 +27,7 @@ I'm a third-year computer science student at DSCE, Bengaluru (class of 2028). I 
 <a href="https://github.com/SdSarthak/AegisAI/pulls?q=is%3Apr+is%3Amerged+author%3AAnishCoder2006"><img src="assets/oss/aegisai.svg" height="32" alt="AegisAI: 3 merged"></a>
 <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AAnishCoder2006+org%3Aunikraft"><img src="assets/oss/unikraft.svg" height="32" alt="Unikraft: 2 merged"></a>
 <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AAnishCoder2006+org%3Akeploy"><img src="assets/oss/keploy.svg" height="32" alt="Keploy: 2 merged"></a>
-<a href="https://github.com/edulinq/autograder-server/pulls?q=is%3Apr+is%3Amerged+author%3AAnishCoder2006"><img src="assets/oss/autograder-server.svg" height="32" alt="Autograder Server: 1 merged"></a>
+<a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AAnishCoder2006+org%3Aedulinq"><img src="assets/oss/autograder-server.svg" height="32" alt="Autograder: 3 merged"></a>
 <a href="https://github.com/GitMetricsLab/github_tracker/pulls?q=is%3Apr+is%3Amerged+author%3AAnishCoder2006"><img src="assets/oss/github-tracker.svg" height="32" alt="GitHub Tracker: 1 merged"></a>
 </p>
 
