@@ -14,10 +14,10 @@ I'm a third-year computer science student at DSCE, Bengaluru (class of 2028). I 
 
 ## Open source
 
-**40 merged pull requests in 9 projects, 29 of them in CNCF projects.** Click a card to see the pull requests.
+**42 merged pull requests in 9 projects, 31 of them in CNCF projects.** Click a card to see the pull requests.
 
 <p align="center">
-<a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AAnishCoder2006+org%3Akubescape"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss/kubescape-dark.svg"><img src="assets/oss/kubescape-light.svg" width="410" alt="Kubescape: 19 merged pull requests. New prioritize command, CEL admission policies and fixes to the auto-fixer"></picture></a>
+<a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AAnishCoder2006+org%3Akubescape"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss/kubescape-dark.svg"><img src="assets/oss/kubescape-light.svg" width="410" alt="Kubescape: 21 merged pull requests. New prioritize command, CEL admission policies and fixes to the auto-fixer"></picture></a>
 <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AAnishCoder2006+org%3Aopen-telemetry"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss/opentelemetry-dark.svg"><img src="assets/oss/opentelemetry-light.svg" width="410" alt="OpenTelemetry Go: 4 merged pull requests. Exporters now honor the Shutdown deadline during an in-flight export"></picture></a>
 <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AAnishCoder2006+org%3Aopencost"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss/opencost-dark.svg"><img src="assets/oss/opencost-light.svg" width="410" alt="OpenCost: 3 merged pull requests. Fixed a panic on shutdown and unit prices wrongly added together"></picture></a>
 <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AAnishCoder2006+org%3Ajaegertracing"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss/jaeger-dark.svg"><img src="assets/oss/jaeger-light.svg" width="410" alt="Jaeger: 3 merged pull requests. Requests in flight finish on shutdown, safer index clean-up and rollover"></picture></a>
